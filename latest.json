@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:14:19.838734+00:00",
+  "generated_at": "2026-12-04T10:50:38.558260+00:00",
   "count": 27,
   "videos": {
     "8OqP5uCRxGM": {
@@ -7,7 +7,10 @@
       "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
       "title": "[월가아재] 0.5% 금리인상? 근데 그거보다 중요한 게 있다? (12월 FOMC 프리뷰)",
       "published": "2026-12-03T11:01:36+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=8OqP5uCRxGM&ei=wZoSa-WlJqeIkucPiNjg-A0&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406577&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=E938C4D555E01DB99713E7D7CC0D1872B51FC6FC.AC74A7D17C05D2F7D630A478FE6552B484442632&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=8OqP5uCRxGM&ei=wZoSa-WlJqeIkucPiNjg-A0&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406577&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=E938C4D555E01DB99713E7D7CC0D1872B51FC6FC.AC74A7D17C05D2F7D630A478FE6552B484442632&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "hPOl4VKplbY": {
@@ -15,6 +18,14 @@
       "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
       "title": "[월가아재] 이미 바닥난 살림에 이자 부담까지, 지금 금리를 올리는 게 맞을까?",
       "published": "2026-12-01T10:34:31+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "QT9ED8rawtQ": {
+      "channel": "소수몽키",
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "title": "급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법",
+      "published": "2026-12-04T08:31:50+00:00",
       "subs": {},
       "transcript": ""
     },
@@ -42,12 +53,26 @@
       "subs": {},
       "transcript": ""
     },
-    "8WXUg04sqKg": {
-      "channel": "소수몽키",
-      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
-      "title": "미국주식 적립식 투자 이걸로 고민 끝? 미국 주요 지수 한번에 투자하는 법",
-      "published": "2026-11-27T10:06:52+00:00",
-      "subs": {},
+    "R4CQ7NYtS6I": {
+      "channel": "서대리TV",
+      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
+      "title": "평균 순자산 5억 시대. 그럼 경제적 자유는 얼마 필요할까?",
+      "published": "2026-12-04T10:22:23+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=R4CQ7NYtS6I&ei=0JoSa-qLNPOJkucPsqPZsQI&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406592&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=8AB7A9445A6AB4FB7B4B90F706F6C56E5FDAC26C.C89D852A4A83A607F69F3616F05D82BC62F225F0&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=R4CQ7NYtS6I&ei=0JoSa-qLNPOJkucPsqPZsQI&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406592&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=8AB7A9445A6AB4FB7B4B90F706F6C56E5FDAC26C.C89D852A4A83A607F69F3616F05D82BC62F225F0&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
+      "transcript": ""
+    },
+    "zL1QhuKSMwc": {
+      "channel": "서대리TV",
+      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
+      "title": "이걸 할 수 있으면 주식투자로 엄청 벌 수 있습니다",
+      "published": "2026-12-04T03:49:43+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=zL1QhuKSMwc&ei=0ZoSa77zJOG0kucPk5XmqAI&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406593&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=2144210096FCF1C8AFC1A8346C0C38B7EBE48F17.015080412D01F7A99BF78D0D12995888C4BADFFB&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=zL1QhuKSMwc&ei=0ZoSa77zJOG0kucPk5XmqAI&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406593&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=2144210096FCF1C8AFC1A8346C0C38B7EBE48F17.015080412D01F7A99BF78D0D12995888C4BADFFB&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "szpsvsK_5iw": {
@@ -74,19 +99,19 @@
       "subs": {},
       "transcript": ""
     },
-    "lwa_6zNiCSY": {
-      "channel": "서대리TV",
-      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
-      "title": "앞으로 5년 안에 경제적 자유 얻어야 한다 (댓글)",
-      "published": "2026-11-30T11:13:16+00:00",
+    "tGh90mTseK0": {
+      "channel": "언더스탠딩",
+      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+      "title": "Live on 12/4(금) 반도체 빼면 더 폭락 한국 기업의 문제 (파인드어스 이재용 회계사)",
+      "published": "2026-12-04T08:11:17+00:00",
       "subs": {},
       "transcript": ""
     },
-    "TWyzPPa94B0": {
-      "channel": "서대리TV",
-      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
-      "title": "주식투자 10년 하면서 이런 적은 처음",
-      "published": "2026-11-29T07:21:34+00:00",
+    "mfPxfncl1GA": {
+      "channel": "언더스탠딩",
+      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+      "title": "미국 2.5배 에너지 붓는 중국, AI 시대에 한국 제조업이 밀리는 이유 [전기국가 1부] (단국대 경제학과 조홍종 교수)",
+      "published": "2026-12-04T08:01:49+00:00",
       "subs": {},
       "transcript": ""
     },
@@ -95,7 +120,10 @@
       "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
       "title": "10개월 동안 도와준 적의 책사, 진짜 목적은 복수였다",
       "published": "2026-12-03T14:15:28+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=UbCT4h98WSI&ei=4JoSa7_TAfeEkucP5fzSoAc&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406608&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=222001FEC4994102D629381B375F2193F3475ADD.BC67AF1C64B5E81810BB512F133EFDFE108AE028&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=UbCT4h98WSI&ei=4JoSa7_TAfeEkucP5fzSoAc&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406608&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=222001FEC4994102D629381B375F2193F3475ADD.BC67AF1C64B5E81810BB512F133EFDFE108AE028&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "vDVF4oOBQ4o": {
@@ -114,28 +142,15 @@
       "subs": {},
       "transcript": ""
     },
-    "KqFWfqMMOw8": {
-      "channel": "언더스탠딩",
-      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-      "title": "전투기 수직이착륙이 가능하다면?",
-      "published": "2026-12-02T14:15:23+00:00",
-      "subs": {},
-      "transcript": ""
-    },
-    "xCr0vNYvfp4": {
-      "channel": "언더스탠딩",
-      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-      "title": "[버핏 평전 몰아보기] 반 토막 4번 냈지만, 65세부터 재산 90% 폭발한 이유 (김학균 신영증권 리서치센터장)",
-      "published": "2026-12-02T12:25:34+00:00",
-      "subs": {},
-      "transcript": ""
-    },
     "bUG55deqDXE": {
       "channel": "Patrick Boyle",
       "channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
       "title": "\"We May Have Just Nationalized Nvidia\"",
       "published": "2026-11-28T17:32:50+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=bUG55deqDXE&ei=55oSa4OUH42AkucP28WPoQc&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406615&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=8C4D8CE81B37ECB28A0D03AF9CD0CEF260CB5B1B.9605F89028E1DDC192564BAE2127549145FB2818&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=bUG55deqDXE&ei=55oSa4OUH42AkucP28WPoQc&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406615&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=8C4D8CE81B37ECB28A0D03AF9CD0CEF260CB5B1B.9605F89028E1DDC192564BAE2127549145FB2818&key=yt8&kind=asr&lang=en&variant=unified"
+      },
       "transcript": ""
     },
     "HjNq5n1TlA8": {
@@ -167,7 +182,10 @@
       "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
       "title": "Hidden Assets Powered the Mag Seven | A $4.5B Quant on Valuing What Can't Be Seen",
       "published": "2026-11-29T15:28:47+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=N2WotrADOls&ei=8ZoSa-ZFrL2S5w_YrpaICA&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406625&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=E8160B5456FA65955C64B278C036EFC7F9180931.5A6E6FAE0A215860CED2BE18483820B0A431DE47&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=N2WotrADOls&ei=8ZoSa-ZFrL2S5w_YrpaICA&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406625&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=E8160B5456FA65955C64B278C036EFC7F9180931.5A6E6FAE0A215860CED2BE18483820B0A431DE47&key=yt8&kind=asr&lang=en&variant=unified"
+      },
       "transcript": ""
     },
     "tgo_C5MElxQ": {
@@ -176,6 +194,17 @@
       "title": "America's Reindustrialization Is Just Getting Started | GMO's Sam Klar on How to Invest in It",
       "published": "2026-11-27T14:25:26+00:00",
       "subs": {},
+      "transcript": ""
+    },
+    "n2XrSjdHSdE": {
+      "channel": "The Compound",
+      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
+      "title": "Treasuries or QQQ: Which Would You Choose?",
+      "published": "2026-12-03T21:09:42+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=n2XrSjdHSdE&ei=9JoSa7SzNJWKkucP3-mfqQg&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406628&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=809E6F0108DD3A879C4D01E259ECA20F197B8B5C.6E4F1C6CD029422D1E778F758EEDEE95C3ABEF87&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=n2XrSjdHSdE&ei=9JoSa7SzNJWKkucP3-mfqQg&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406628&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=809E6F0108DD3A879C4D01E259ECA20F197B8B5C.6E4F1C6CD029422D1E778F758EEDEE95C3ABEF87&key=yt8&kind=asr&lang=en&variant=unified"
+      },
       "transcript": ""
     },
     "c41yLeJxO5Q": {
@@ -191,7 +220,10 @@
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
       "title": "Peter Lynch tells Josh his best Warren Buffett story",
       "published": "2026-12-03T15:30:51+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=tb1mrS2VFtE&ei=-JoSa4aJH9G1kucPuPOjmQM&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406632&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=253E53A2ED9E539D4ADE3B29809C5FDE4D7D74F6.7ADCB8B19F5DFB7355BF9E4E7720B63F64328E6D&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=tb1mrS2VFtE&ei=-JoSa4aJH9G1kucPuPOjmQM&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796406632&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=253E53A2ED9E539D4ADE3B29809C5FDE4D7D74F6.7ADCB8B19F5DFB7355BF9E4E7720B63F64328E6D&key=yt8&kind=asr&lang=en&variant=unified"
+      },
       "transcript": ""
     },
     "8kP--RJ3FEE": {
@@ -207,14 +239,6 @@
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
       "title": "Why So Few Investors Actually Invest Like Warren Buffett",
       "published": "2026-12-02T20:06:15+00:00",
-      "subs": {},
-      "transcript": ""
-    },
-    "pbxxgJYpqrk": {
-      "channel": "The Compound",
-      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "title": "Should Everyone Own More Stocks?",
-      "published": "2026-12-02T18:45:47+00:00",
       "subs": {},
       "transcript": ""
     }
