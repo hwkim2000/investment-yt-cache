@@ -1,7 +1,50 @@
 {
-  "generated_at": "2026-12-09T06:13:47.950443+00:00",
-  "count": 15,
+  "generated_at": "2026-12-10T10:01:26.127631+00:00",
+  "count": 33,
   "videos": {
+    "2OUUX2ZHwXo": {
+      "channel": "월가아재의과학적투자",
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "title": "[월가아재] 원화 강하면 수출 망한다? 한국은행 총재가 걱정하지 않는 이유가 따로 있습니다",
+      "published": "2026-12-10T08:00:27+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "ecz4mMsHx04": {
+      "channel": "월가아재의과학적투자",
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "title": "[월가아재] 정부는 왜 일찍 움직였나? 달라진 코스피 시간표",
+      "published": "2026-12-08T11:00:33+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "OqzMGNsu65s": {
+      "channel": "월가아재의과학적투자",
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "title": "[월가아재] 삼전닉스 손실, 무력감의 실체를 들여다봅니다 (대처법 2편)",
+      "published": "2026-12-07T11:42:33+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=OqzMGNsu65s&ei=KHgaa_-eD9T8sfIPt4qT0Qg&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922008&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=111BDE9792749E4E94441A41947E88137825A397.E8733EAB01EEAEB8FF28E1EDDC7F1762EB700B76&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=OqzMGNsu65s&ei=KHgaa_-eD9T8sfIPt4qT0Qg&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922008&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=111BDE9792749E4E94441A41947E88137825A397.E8733EAB01EEAEB8FF28E1EDDC7F1762EB700B76&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
+      "transcript": ""
+    },
+    "4d1jRZP9Lek": {
+      "channel": "월가아재의과학적투자",
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "title": "[월가아재] 삼전닉스 손실, 산 이유가 지금도 유효한지부터 점검해야 합니다 (대처법 1편)",
+      "published": "2026-12-04T10:59:36+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "8OqP5uCRxGM": {
+      "channel": "월가아재의과학적투자",
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "title": "[월가아재] 0.5% 금리인상? 근데 그거보다 중요한 게 있다? (12월 FOMC 프리뷰)",
+      "published": "2026-12-03T11:01:36+00:00",
+      "subs": {},
+      "transcript": ""
+    },
     "P_W08C0kiOc": {
       "channel": "소수몽키",
       "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
@@ -15,7 +58,10 @@
       "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
       "title": "AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들",
       "published": "2026-12-07T10:55:08+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=DiU9UPPbcgE&ei=Mngaa8jfBriosfIP3frjuA4&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922018&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=D662C924052221545B0700559D78EB62C316F1A8.9BB4F176C0442A8536BDEB0B1804D66163C5AF25&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=DiU9UPPbcgE&ei=Mngaa8jfBriosfIP3frjuA4&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922018&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=D662C924052221545B0700559D78EB62C316F1A8.9BB4F176C0442A8536BDEB0B1804D66163C5AF25&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "QT9ED8rawtQ": {
@@ -24,6 +70,25 @@
       "title": "급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법",
       "published": "2026-12-04T08:31:50+00:00",
       "subs": {},
+      "transcript": ""
+    },
+    "VdWtrtZOwws": {
+      "channel": "서대리TV",
+      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
+      "title": "서학개미 덕분에 미국주식 23시간 거래 열렸다",
+      "published": "2026-12-10T03:20:07+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "ZHR7Z1MlwiU": {
+      "channel": "서대리TV",
+      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
+      "title": "60세 전에 금융자산 4억을 목표로 모아갑시다",
+      "published": "2026-12-09T14:13:03+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=ZHR7Z1MlwiU&ei=OHgaa7-oO-zDsfIPxNqb0Ao&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922024&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=6EE3694AECA6D473EC595D0A808DC15D5BE5C116.D4313B89AE04CB779B9E643E2ADE38F87D9070F1&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=ZHR7Z1MlwiU&ei=OHgaa7-oO-zDsfIPxNqb0Ao&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922024&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=6EE3694AECA6D473EC595D0A808DC15D5BE5C116.D4313B89AE04CB779B9E643E2ADE38F87D9070F1&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "Zvb-SAhdAX4": {
@@ -50,19 +115,71 @@
       "subs": {},
       "transcript": ""
     },
-    "R4CQ7NYtS6I": {
-      "channel": "서대리TV",
-      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
-      "title": "경제적 자유를 원한다면 순자산 중앙값 대신 여기에 집중하세요",
-      "published": "2026-12-04T10:22:23+00:00",
+    "o657LkjWeCo": {
+      "channel": "독거투자일지TV",
+      "channel_id": "UCAT4OjhTXaTJsfrE2uwzOig",
+      "title": "코스피 목표가 12500 에서 7500, 월가에서 싹뚝 잘랐습니다(독거투자일지)",
+      "published": "2026-12-09T03:40:58+00:00",
       "subs": {},
       "transcript": ""
     },
-    "zL1QhuKSMwc": {
-      "channel": "서대리TV",
-      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
-      "title": "이걸 할 수 있으면 주식투자로 엄청 벌 수 있습니다",
-      "published": "2026-12-04T03:49:43+00:00",
+    "GWSqPFz_fUw": {
+      "channel": "독거투자일지TV",
+      "channel_id": "UCAT4OjhTXaTJsfrE2uwzOig",
+      "title": "밑도 끝도 없이 내려가는 달러원 환율, 어떻게 대처해야할까?(독거투자일지)",
+      "published": "2026-12-07T02:41:46+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=GWSqPFz_fUw&ei=Rngaa_KYHZ3ZsfIP8ei1wQk&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922038&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=6AFCA849B5BCD6563DA80C1B4B2EB7DFD3846224.441F14B877A7E92D6FA42FDC9F4E54A709FAFEB4&key=yt8&kind=asr&lang=ko&variant=gemini"
+      },
+      "transcript": ""
+    },
+    "LJg3bBStYVs": {
+      "channel": "독거투자일지TV",
+      "channel_id": "UCAT4OjhTXaTJsfrE2uwzOig",
+      "title": "드디어 코스피를 팔고 있습니다/폭락한 비트코인 어떻게 바라봐야 하나?",
+      "published": "2026-12-06T08:31:29+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "TBtV-3wQubY": {
+      "channel": "언더스탠딩",
+      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+      "title": "12/10(목) 삼성이 키운 베트남 이제는 기술까지 원한다 (고영경 교수/연세대 디지털통상연구센터)",
+      "published": "2026-12-10T07:50:30+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "ee9_yWRNjlA": {
+      "channel": "언더스탠딩",
+      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+      "title": "급제동 걸린 다올·유진 M&A. 50%+1주 의무공개매수 법안의 적나라한 허점 (김상훈 / 언더스탠딩 기자)",
+      "published": "2026-12-10T07:55:04+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "aKm5av1bB_k": {
+      "channel": "언더스탠딩",
+      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+      "title": "결국 금리가 모든 것을 결정한다",
+      "published": "2026-12-09T14:15:38+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "0KamabcHDrc": {
+      "channel": "언더스탠딩",
+      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+      "title": "주문 대기만 5년. 금값된 가스터빈 날개. 금리에 묶인 빅테크 1000조 투자의 딜레마 [2부] (COR산업전략연구원 권효재 대표(서울대 겸임 교수))",
+      "published": "2026-12-09T12:25:34+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=0KamabcHDrc&ei=Ungaa-j6KvSQsfIP4eSq4Ak&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922050&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=2CC1A1583D02370DAF36776521CCA50CF5309069.319B9891C2F84F76AD2ADD978021F3B37F843AB5&key=yt8&kind=asr&lang=ko&variant=unified"
+      },
+      "transcript": ""
+    },
+    "KbX7X8AzCAs": {
+      "channel": "언더스탠딩",
+      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+      "title": "12월 FOMC 금리 인상 분수령. 반도체 목표가 하향의 진실 (26.12.08 촬영) [이선엽대표/AFW파트너스]",
+      "published": "2026-12-09T07:55:22+00:00",
       "subs": {},
       "transcript": ""
     },
@@ -82,11 +199,62 @@
       "subs": {},
       "transcript": ""
     },
+    "RmQbRo829BY": {
+      "channel": "Excess Returns",
+      "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
+      "title": "Has the Bond Market Hit Its AI Limit? | Why a $5B Bond Manager Owns No AI Debt",
+      "published": "2026-12-09T15:11:12+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=RmQbRo829BY&ei=XHgaa9PgLfmosfIP-6G0uA4&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922060&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=36D35E2FA6E6170FD8F2E4FFA02364CFC5EECFBD.EA365CF1AE0B020691DCC7B055DE150B6ECC354D&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=RmQbRo829BY&ei=XHgaa9PgLfmosfIP-6G0uA4&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922060&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=36D35E2FA6E6170FD8F2E4FFA02364CFC5EECFBD.EA365CF1AE0B020691DCC7B055DE150B6ECC354D&key=yt8&kind=asr&lang=en&variant=unified"
+      },
+      "transcript": ""
+    },
+    "75EAoG9yiZ4": {
+      "channel": "Excess Returns",
+      "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
+      "title": "The Storm is Here | How to Invest Through It",
+      "published": "2026-12-08T14:05:59+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "blCw6-39nGk": {
+      "channel": "Excess Returns",
+      "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
+      "title": "The Wealth Effect Trap | What Tech IPO Selling Means for 2027",
+      "published": "2026-12-07T15:43:49+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "dYhIkJJeTwU": {
+      "channel": "Excess Returns",
+      "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
+      "title": "The Bank of Nvidia Is at Risk. The Wealth Effect Reverses at 7,000. What If the Dip Can't Be Bought?",
+      "published": "2026-12-05T15:34:16+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "HjNq5n1TlA8": {
+      "channel": "Excess Returns",
+      "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
+      "title": "The Bubble No One Can Let Pop | Harris Kupperman on What AI Spending Is Hiding in the Economy",
+      "published": "2026-12-03T16:42:32+00:00",
+      "subs": {},
+      "transcript": ""
+    },
     "dfcqv4Y1OyQ": {
       "channel": "The Compound",
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "title": "ATC 252",
-      "published": "2026-12-08T16:13:32+00:00",
+      "title": "Is a Roth 401(K) Always Better Than Pretax?",
+      "published": "2026-12-09T18:50:34+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "2IUInr-bN7Q": {
+      "channel": "The Compound",
+      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
+      "title": "Is Bitcoin Really Dead This Time? | Animal Spirits 494",
+      "published": "2026-12-09T11:00:23+00:00",
       "subs": {},
       "transcript": ""
     },
@@ -103,7 +271,10 @@
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
       "title": "Do We Really Need 23-Hour Stock Trading?",
       "published": "2026-12-07T18:42:55+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=GJDg6HyTqpQ&ei=cngaa7vuKLudsfIPnPfY6AY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922082&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=962F5E4E7C224BD4DBE219955232F872D88D86C8.DD29FFCE7A1C9D8AD57104406878B44E5CF97A1F&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=GJDg6HyTqpQ&ei=cngaa7vuKLudsfIPnPfY6AY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1796922082&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=962F5E4E7C224BD4DBE219955232F872D88D86C8.DD29FFCE7A1C9D8AD57104406878B44E5CF97A1F&key=yt8&kind=asr&lang=en&variant=unified"
+      },
       "transcript": ""
     },
     "oXoqB0GihQk": {
@@ -111,14 +282,6 @@
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
       "title": "Every Great Invention Has a Hidden Cost",
       "published": "2026-12-06T02:56:22+00:00",
-      "subs": {},
-      "transcript": ""
-    },
-    "cy3dtWREBnE": {
-      "channel": "The Compound",
-      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "title": "Trading in a Time of Science Fiction | TCAF 271",
-      "published": "2026-12-04T11:00:16+00:00",
       "subs": {},
       "transcript": ""
     }
