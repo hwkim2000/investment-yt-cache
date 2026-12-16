@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T15:49:16.880765+00:00",
-  "count": 28,
+  "generated_at": "2026-12-16T09:39:16.039090+00:00",
+  "count": 27,
   "videos": {
     "rZUIvZlkNd8": {
       "channel": "월가아재의과학적투자",
@@ -39,7 +39,21 @@
       "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
       "title": "엔비디아 자금줄 뚝 끊긴다?  AI 약한고리 문제 결국 터질까",
       "published": "2026-12-14T13:18:33+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=j20BI5jMd7I&ei=D1wia8faFp2pkucPyJX00AY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439103&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=446C65004AA0AC5831AF5BB23516FE27A3EC9760.DAD7509B7F7A3C7F7A362047EBC75555A82DD3C9&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=j20BI5jMd7I&ei=D1wia8faFp2pkucPyJX00AY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439103&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=446C65004AA0AC5831AF5BB23516FE27A3EC9760.DAD7509B7F7A3C7F7A362047EBC75555A82DD3C9&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
+      "transcript": ""
+    },
+    "J1bcoqDOsHE": {
+      "channel": "서대리TV",
+      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
+      "title": "미국 ETF 요즘 왜 이래..?",
+      "published": "2026-12-16T03:30:10+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=J1bcoqDOsHE&ei=EFwia9SlFc3DkucP4afc0As&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439104&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=D2EAEC3029EB9C443D541AE6856BC747AF851BA7.64C546F12F0F173DB16FAA840FF9D98EE3973BD6&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=J1bcoqDOsHE&ei=EFwia9SlFc3DkucP4afc0As&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439104&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=D2EAEC3029EB9C443D541AE6856BC747AF851BA7.64C546F12F0F173DB16FAA840FF9D98EE3973BD6&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "KbZJvneg2bc": {
@@ -63,10 +77,7 @@
       "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
       "title": "이런 분은 지금 주식 사면 안됩니다",
       "published": "2026-12-13T02:54:05+00:00",
-      "subs": {
-        "ko": "https://www.youtube.com/api/timedtext?v=Rwy_u11_zVY&ei=PGEha9OgPIKUsfIP-OudwAw&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797374893&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=71A8E5F67552724890F4D4C251C30BE1FE827509.D8A1B5AA0C0E51537AFB7E3429CEAD9128AC6914&key=yt8&kind=asr&lang=ko&variant=unified",
-        "en": "https://www.youtube.com/api/timedtext?v=Rwy_u11_zVY&ei=PGEha9OgPIKUsfIP-OudwAw&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797374893&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=71A8E5F67552724890F4D4C251C30BE1FE827509.D8A1B5AA0C0E51537AFB7E3429CEAD9128AC6914&key=yt8&kind=asr&lang=en&variant=timing-optimized"
-      },
+      "subs": {},
       "transcript": ""
     },
     "yYBHfLGZWGM": {
@@ -77,28 +88,24 @@
       "subs": {},
       "transcript": ""
     },
-    "97PTztvGvxo": {
-      "channel": "서대리TV",
-      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
-      "title": "JP모건이 달러 환율 1,000원 간다네요",
-      "published": "2026-12-10T13:31:25+00:00",
-      "subs": {},
-      "transcript": ""
-    },
     "L9uOtjK7tuY": {
       "channel": "독거투자일지TV",
       "channel_id": "UCAT4OjhTXaTJsfrE2uwzOig",
       "title": "하락폭 깊어지는 메모리 가격, 장기계약 LTA 취소 가능성은?(독거투자일지)",
       "published": "2026-12-11T10:22:18+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=L9uOtjK7tuY&ei=HFwia_3fGOGXr9gP-tqTEQ&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439116&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=2FDAFDAF6C9888CEB752881EFB427A3F949B4AB3.CC1F17B4F0F1FE86615A6E37B82C30C0C4180AE8&key=yt8&kind=asr&lang=ko&variant=gemini"
+      },
       "transcript": ""
     },
-    "o657LkjWeCo": {
-      "channel": "독거투자일지TV",
-      "channel_id": "UCAT4OjhTXaTJsfrE2uwzOig",
-      "title": "코스피 목표가 12500 에서 7500, 월가에서 싹뚝 잘랐습니다(독거투자일지)",
-      "published": "2026-12-09T03:40:58+00:00",
-      "subs": {},
+    "XxC8awDagmA": {
+      "channel": "언더스탠딩",
+      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+      "title": "플로리다 턱밑에 중국 비밀 기지. 미국에 부족한 코발트도 풍부 [김상훈/ 언더스탠딩 기자]",
+      "published": "2026-12-16T07:55:28+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=XxC8awDagmA&ei=HVwia53sEqzDkucP06Hg2QQ&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439117&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=326D3FEC084957BAD66291C103480A98A7D74B1D.6721EC343C33A08E9E0EE6B4F17FB769FF807CE2&key=yt8&kind=asr&lang=ko&variant=unified"
+      },
       "transcript": ""
     },
     "zihX9Uj7yDU": {
@@ -106,7 +113,10 @@
       "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
       "title": "부자는 왜 감옥에 안 갈까?",
       "published": "2026-12-15T14:15:15+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=zihX9Uj7yDU&ei=Hlwia_XIEdOWr9gPnoSFwAY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439118&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=824C3A20629FD130EA2EB34B6AF7E815EAF8A470.ADFA11DCE0AAF8518BE2836AB985AE4BA895CE0D&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=zihX9Uj7yDU&ei=Hlwia_XIEdOWr9gPnoSFwAY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439118&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=824C3A20629FD130EA2EB34B6AF7E815EAF8A470.ADFA11DCE0AAF8518BE2836AB985AE4BA895CE0D&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "7lYR7K1GSw0": {
@@ -130,14 +140,6 @@
       "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
       "title": "미국과 중국 갈등이 길어질수록 돈 버는 나라",
       "published": "2026-12-14T14:15:05+00:00",
-      "subs": {},
-      "transcript": ""
-    },
-    "qBZGYtUzB_c": {
-      "channel": "언더스탠딩",
-      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-      "title": "2026년 노벨경제학상 완전 해부. 말 한마디로 금리 움직이는 중앙은행의 공식 (김나영/경제전문작가)",
-      "published": "2026-12-14T12:25:35+00:00",
       "subs": {},
       "transcript": ""
     },
@@ -189,43 +191,46 @@
       "subs": {},
       "transcript": ""
     },
+    "hb_RiVuUIog": {
+      "channel": "The Compound",
+      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
+      "title": "Will the stock market rise in 2027?",
+      "published": "2026-12-16T02:22:15+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "3fIITFoBuoY": {
+      "channel": "The Compound",
+      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
+      "title": "Did Everyday Investors Become Bitcoin Exit Liquidity?",
+      "published": "2026-12-16T02:18:42+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "UooDNcbBXhw": {
+      "channel": "The Compound",
+      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
+      "title": "Carl Icahn’s Fall-Off Must Be Studied | WAYT?",
+      "published": "2026-12-15T23:08:45+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "CyfbHeqhNpw": {
+      "channel": "The Compound",
+      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
+      "title": "A Simple Way to Tell If AI Stocks Are in a Bubble",
+      "published": "2026-12-15T20:58:18+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=CyfbHeqhNpw&ei=QFwia_uYM4m0kucPrMKcsAQ&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439152&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=C0F6571B4B717015D4891EB713351D83E4A87EB6.69D0210FC26F0C3B7DE1606EB08E10880756A249&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=CyfbHeqhNpw&ei=QFwia_uYM4m0kucPrMKcsAQ&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439152&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=C0F6571B4B717015D4891EB713351D83E4A87EB6.69D0210FC26F0C3B7DE1606EB08E10880756A249&key=yt8&kind=asr&lang=en&variant=unified"
+      },
+      "transcript": ""
+    },
     "UP2-WkzWEVQ": {
       "channel": "The Compound",
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
       "title": "Why Hasn’t the U.S. Economy Cracked Yet?",
       "published": "2026-12-15T04:09:01+00:00",
-      "subs": {},
-      "transcript": ""
-    },
-    "zNHzT_gA9hU": {
-      "channel": "The Compound",
-      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "title": "History Says You Buy Them Now | WDWL",
-      "published": "2026-12-14T22:00:02+00:00",
-      "subs": {},
-      "transcript": ""
-    },
-    "5q9pf84EHqk": {
-      "channel": "The Compound",
-      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "title": "Not All Cheap Stocks Are Good Investments",
-      "published": "2026-12-14T16:31:47+00:00",
-      "subs": {},
-      "transcript": ""
-    },
-    "webIYT0LrbM": {
-      "channel": "The Compound",
-      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "title": "Your Retirement Fund Could Soon Include Private Equity",
-      "published": "2026-12-13T21:24:18+00:00",
-      "subs": {},
-      "transcript": ""
-    },
-    "8qKJje-lY68": {
-      "channel": "The Compound",
-      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "title": "Could Anti-AI Sentiment Crush the AI Trade?",
-      "published": "2026-12-13T18:12:53+00:00",
       "subs": {},
       "transcript": ""
     }
