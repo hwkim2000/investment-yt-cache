@@ -1,13 +1,16 @@
 {
-  "generated_at": "2026-12-16T09:39:16.039090+00:00",
-  "count": 27,
+  "generated_at": "2026-12-17T01:57:26.269097+00:00",
+  "count": 28,
   "videos": {
     "rZUIvZlkNd8": {
       "channel": "월가아재의과학적투자",
       "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
       "title": "[월가아재] 주가 하락해도 연준은 안 구해준다? 워시의 찜찜한 답변 | FOMC 리뷰",
       "published": "2026-12-15T09:55:30+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=rZUIvZlkNd8&ei=UUEja-PoB5Kvt7EPocSfsQE&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497793&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=798E6A9831F4FE899DF7EAB736F5020638DE89C4.74202760AB438E81893C2498D09A86F2644D0AC1&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=rZUIvZlkNd8&ei=UUEja-PoB5Kvt7EPocSfsQE&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497793&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=798E6A9831F4FE899DF7EAB736F5020638DE89C4.74202760AB438E81893C2498D09A86F2644D0AC1&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "N_Zd-B8hgWc": {
@@ -23,7 +26,21 @@
       "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
       "title": "[월가아재] “원화 더 강해질 수도 있습니다.” 신현송 한국은행 총재가 생각하는 큰 그림",
       "published": "2026-12-10T08:00:27+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=2OUUX2ZHwXo&ei=VEEja9bqOqeQsfIPy-WkyQw&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497796&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=5D04B5AD24E0D1CEED3D8B78ED6A2ED18CD6DF31.737FCD761C20A809C434E456E2C72C2B0BABAB74&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=2OUUX2ZHwXo&ei=VEEja9bqOqeQsfIPy-WkyQw&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497796&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=5D04B5AD24E0D1CEED3D8B78ED6A2ED18CD6DF31.737FCD761C20A809C434E456E2C72C2B0BABAB74&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
+      "transcript": ""
+    },
+    "UeNAZmuubQ8": {
+      "channel": "소수몽키",
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "title": "'올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까",
+      "published": "2026-12-16T12:46:03+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=UeNAZmuubQ8&ei=VUEja8r5L_uosfIPvYa06Q0&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497797&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=D4AD2942F3D07733EEF2CF224F71A6D95D6BFD6F.E7F83B80759F375BFF638FA34418762B05C6102B&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=UeNAZmuubQ8&ei=VUEja8r5L_uosfIPvYa06Q0&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497797&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=D4AD2942F3D07733EEF2CF224F71A6D95D6BFD6F.E7F83B80759F375BFF638FA34418762B05C6102B&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "qrFvVRiT7BY": {
@@ -31,7 +48,10 @@
       "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
       "title": "결국 무언가 부러져야 이번 하락장 끝난다? 연준의 실수 반복될까",
       "published": "2026-12-15T11:53:17+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=qrFvVRiT7BY&ei=VkEja6aUJMeTsfIPxaWRmAs&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497798&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=B89B03C87C2D053E2DAE1C04F32C26244AB5CAA8.704124477583DFF2EA5F602C7A91070F5A096753&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=qrFvVRiT7BY&ei=VkEja6aUJMeTsfIPxaWRmAs&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497798&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=B89B03C87C2D053E2DAE1C04F32C26244AB5CAA8.704124477583DFF2EA5F602C7A91070F5A096753&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "j20BI5jMd7I": {
@@ -39,10 +59,15 @@
       "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
       "title": "엔비디아 자금줄 뚝 끊긴다?  AI 약한고리 문제 결국 터질까",
       "published": "2026-12-14T13:18:33+00:00",
-      "subs": {
-        "ko": "https://www.youtube.com/api/timedtext?v=j20BI5jMd7I&ei=D1wia8faFp2pkucPyJX00AY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439103&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=446C65004AA0AC5831AF5BB23516FE27A3EC9760.DAD7509B7F7A3C7F7A362047EBC75555A82DD3C9&key=yt8&kind=asr&lang=ko&variant=unified",
-        "en": "https://www.youtube.com/api/timedtext?v=j20BI5jMd7I&ei=D1wia8faFp2pkucPyJX00AY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439103&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=446C65004AA0AC5831AF5BB23516FE27A3EC9760.DAD7509B7F7A3C7F7A362047EBC75555A82DD3C9&key=yt8&kind=asr&lang=en&variant=timing-optimized"
-      },
+      "subs": {},
+      "transcript": ""
+    },
+    "WZlTB7MOJEc": {
+      "channel": "서대리TV",
+      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
+      "title": "내년에 생산적금융 ISA 무조건 바로 만드세요",
+      "published": "2026-12-16T11:36:29+00:00",
+      "subs": {},
       "transcript": ""
     },
     "J1bcoqDOsHE": {
@@ -50,10 +75,7 @@
       "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
       "title": "미국 ETF 요즘 왜 이래..?",
       "published": "2026-12-16T03:30:10+00:00",
-      "subs": {
-        "ko": "https://www.youtube.com/api/timedtext?v=J1bcoqDOsHE&ei=EFwia9SlFc3DkucP4afc0As&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439104&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=D2EAEC3029EB9C443D541AE6856BC747AF851BA7.64C546F12F0F173DB16FAA840FF9D98EE3973BD6&key=yt8&kind=asr&lang=ko&variant=unified",
-        "en": "https://www.youtube.com/api/timedtext?v=J1bcoqDOsHE&ei=EFwia9SlFc3DkucP4afc0As&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439104&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=D2EAEC3029EB9C443D541AE6856BC747AF851BA7.64C546F12F0F173DB16FAA840FF9D98EE3973BD6&key=yt8&kind=asr&lang=en&variant=timing-optimized"
-      },
+      "subs": {},
       "transcript": ""
     },
     "KbZJvneg2bc": {
@@ -61,7 +83,10 @@
       "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
       "title": "기술주 투자하려고 나스닥 모으는데, 이게 무슨 일인가요? (ft. 정기 리밸런싱)",
       "published": "2026-12-14T14:28:39+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=KbZJvneg2bc&ei=YEEja--tJpD8sfIPiZDVcA&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497808&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=2D3A4B2DDA519268B71330422723F2FBD6EE062B.2E77B997D4E505FD5EF9C28663CD05277189FCB9&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=KbZJvneg2bc&ei=YEEja--tJpD8sfIPiZDVcA&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497808&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=2D3A4B2DDA519268B71330422723F2FBD6EE062B.2E77B997D4E505FD5EF9C28663CD05277189FCB9&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "wtTdu9SPyU0": {
@@ -69,7 +94,10 @@
       "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
       "title": "금융자산 이만큼 모았으면 그만 아끼고 즐기세요",
       "published": "2026-12-13T10:33:51+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=wtTdu9SPyU0&ei=YUEja6jXGtj2sfIP27G90Qw&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497809&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=B786BDD5A487B72D3E77EF9F00F2415048FEDFED.26E45A2B422232E3766251E590735573B6CC0481&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=wtTdu9SPyU0&ei=YUEja6jXGtj2sfIP27G90Qw&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497809&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=B786BDD5A487B72D3E77EF9F00F2415048FEDFED.26E45A2B422232E3766251E590735573B6CC0481&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
       "transcript": ""
     },
     "Rwy_u11_zVY": {
@@ -80,21 +108,33 @@
       "subs": {},
       "transcript": ""
     },
-    "yYBHfLGZWGM": {
-      "channel": "서대리TV",
-      "channel_id": "UCtQkxwZkrruYdy2bVNNW-Rw",
-      "title": "연금저축펀드 7년차, 이렇게 큰 마이너스는 처음입니다",
-      "published": "2026-12-11T14:05:33+00:00",
-      "subs": {},
-      "transcript": ""
-    },
     "L9uOtjK7tuY": {
       "channel": "독거투자일지TV",
       "channel_id": "UCAT4OjhTXaTJsfrE2uwzOig",
       "title": "하락폭 깊어지는 메모리 가격, 장기계약 LTA 취소 가능성은?(독거투자일지)",
       "published": "2026-12-11T10:22:18+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "c3LmkmQUcCc": {
+      "channel": "언더스탠딩",
+      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+      "title": "성수동 훼손시키는 아저씨 vs 아저씨 훼손하는 성수동",
+      "published": "2026-12-16T14:15:15+00:00",
       "subs": {
-        "ko": "https://www.youtube.com/api/timedtext?v=L9uOtjK7tuY&ei=HFwia_3fGOGXr9gP-tqTEQ&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439116&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=2FDAFDAF6C9888CEB752881EFB427A3F949B4AB3.CC1F17B4F0F1FE86615A6E37B82C30C0C4180AE8&key=yt8&kind=asr&lang=ko&variant=gemini"
+        "ko": "https://www.youtube.com/api/timedtext?v=c3LmkmQUcCc&ei=aEEja_TmIdCKsfIP5P3P6AY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497816&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=28E33F64104964E8042645A2E09A7B54735CE699.8ECDE1B73E9821375CD989A8B598C9C422A1E5B4&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=c3LmkmQUcCc&ei=aEEja_TmIdCKsfIP5P3P6AY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497816&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=28E33F64104964E8042645A2E09A7B54735CE699.8ECDE1B73E9821375CD989A8B598C9C422A1E5B4&key=yt8&kind=asr&lang=en&variant=timing-optimized"
+      },
+      "transcript": ""
+    },
+    "sjt42zOsV_I": {
+      "channel": "언더스탠딩",
+      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+      "title": "우리가 늙는 이유 완전히 잘못 알고 있었다 (KAIST 뇌인지과학과 양재현 교수)",
+      "published": "2026-12-16T12:25:27+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=sjt42zOsV_I&ei=aUEja9ykFbqXsfIPlYf0mQc&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497817&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=530D4434CFA3997C31AEEB94233694A842A367BD.73BA39E8499CAE466C665C2BB50D70B390FE9362&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=sjt42zOsV_I&ei=aUEja9ykFbqXsfIPlYf0mQc&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497817&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=530D4434CFA3997C31AEEB94233694A842A367BD.73BA39E8499CAE466C665C2BB50D70B390FE9362&key=yt8&kind=asr&lang=en&variant=timing-optimized"
       },
       "transcript": ""
     },
@@ -104,7 +144,8 @@
       "title": "플로리다 턱밑에 중국 비밀 기지. 미국에 부족한 코발트도 풍부 [김상훈/ 언더스탠딩 기자]",
       "published": "2026-12-16T07:55:28+00:00",
       "subs": {
-        "ko": "https://www.youtube.com/api/timedtext?v=XxC8awDagmA&ei=HVwia53sEqzDkucP06Hg2QQ&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439117&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=326D3FEC084957BAD66291C103480A98A7D74B1D.6721EC343C33A08E9E0EE6B4F17FB769FF807CE2&key=yt8&kind=asr&lang=ko&variant=unified"
+        "ko": "https://www.youtube.com/api/timedtext?v=XxC8awDagmA&ei=akEja_bnB4qEt7EPvJ6l8QY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497818&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=A4F31AE83372DFFFF0310CE1669B733D06E52B40.EA649295662D98B66CCBD622826D7CAB81890FAB&key=yt8&kind=asr&lang=ko&variant=unified",
+        "en": "https://www.youtube.com/api/timedtext?v=XxC8awDagmA&ei=akEja_bnB4qEt7EPvJ6l8QY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497818&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=A4F31AE83372DFFFF0310CE1669B733D06E52B40.EA649295662D98B66CCBD622826D7CAB81890FAB&key=yt8&kind=asr&lang=en&variant=timing-optimized"
       },
       "transcript": ""
     },
@@ -113,10 +154,7 @@
       "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
       "title": "부자는 왜 감옥에 안 갈까?",
       "published": "2026-12-15T14:15:15+00:00",
-      "subs": {
-        "ko": "https://www.youtube.com/api/timedtext?v=zihX9Uj7yDU&ei=Hlwia_XIEdOWr9gPnoSFwAY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439118&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=824C3A20629FD130EA2EB34B6AF7E815EAF8A470.ADFA11DCE0AAF8518BE2836AB985AE4BA895CE0D&key=yt8&kind=asr&lang=ko&variant=unified",
-        "en": "https://www.youtube.com/api/timedtext?v=zihX9Uj7yDU&ei=Hlwia_XIEdOWr9gPnoSFwAY&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439118&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=824C3A20629FD130EA2EB34B6AF7E815EAF8A470.ADFA11DCE0AAF8518BE2836AB985AE4BA895CE0D&key=yt8&kind=asr&lang=en&variant=timing-optimized"
-      },
+      "subs": {},
       "transcript": ""
     },
     "7lYR7K1GSw0": {
@@ -127,27 +165,19 @@
       "subs": {},
       "transcript": ""
     },
-    "chDzTmEywX8": {
-      "channel": "언더스탠딩",
-      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-      "title": "상가 재건축 빨간불 은마 아파트 뒤집어졌습니다 (언더스탠딩 장순원 기자)",
-      "published": "2026-12-15T07:55:23+00:00",
-      "subs": {},
-      "transcript": ""
-    },
-    "nd2dah0ImRw": {
-      "channel": "언더스탠딩",
-      "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-      "title": "미국과 중국 갈등이 길어질수록 돈 버는 나라",
-      "published": "2026-12-14T14:15:05+00:00",
-      "subs": {},
-      "transcript": ""
-    },
     "Y75duRIVflM": {
       "channel": "Patrick Boyle",
       "channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
       "title": "What Happens If AI Breaks the Math Behind Bitcoin?",
       "published": "2026-12-12T12:33:08+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "Q1cY6dYXh2I": {
+      "channel": "Excess Returns",
+      "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
+      "title": "The AI Bet No One Sees | Why Liz Ann Sonders Is Cautious — and Where She Sees Opportunity",
+      "published": "2026-12-16T14:02:16+00:00",
       "subs": {},
       "transcript": ""
     },
@@ -164,7 +194,10 @@
       "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
       "title": "Can the Market Survive a Tech Sell-Off?",
       "published": "2026-12-14T18:00:08+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=a62Hg4PK9Eo&ei=eUEja-flIs31sfIPwZ3z4Q0&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497833&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=689054E972585D731BD931E9D700BB44B09EEB7C.1A1DBEC9A6284332D64E125C6FF8E02805D4D3B3&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=a62Hg4PK9Eo&ei=eUEja-flIs31sfIPwZ3z4Q0&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497833&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=689054E972585D731BD931E9D700BB44B09EEB7C.1A1DBEC9A6284332D64E125C6FF8E02805D4D3B3&key=yt8&kind=asr&lang=en&variant=unified"
+      },
       "transcript": ""
     },
     "FbG2mHbmqjo": {
@@ -172,7 +205,10 @@
       "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
       "title": "What Would Warren Do? | Buffett, Nvidia and the Price of Reputation",
       "published": "2026-12-13T16:45:10+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=FbG2mHbmqjo&ei=ekEja_r2FbT2sfIP7OGSoAs&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497834&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=A337E4ABC5156C0CE21D60CB9497AEF424E2CA6F.8F1923D0FC9717AE2A6BCEB145241CF6BA1AE1B2&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=FbG2mHbmqjo&ei=ekEja_r2FbT2sfIP7OGSoAs&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497834&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=A337E4ABC5156C0CE21D60CB9497AEF424E2CA6F.8F1923D0FC9717AE2A6BCEB145241CF6BA1AE1B2&key=yt8&kind=asr&lang=en&variant=unified"
+      },
       "transcript": ""
     },
     "h-uDR9AcuGo": {
@@ -180,22 +216,36 @@
       "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
       "title": "Big Sell-Off. Big Santa Rally? What the Options Market Says Comes Next",
       "published": "2026-12-12T15:00:03+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=h-uDR9AcuGo&ei=e0Eja7ijCcTbsfIP48_i4QI&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497835&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=D8ED31D305AD545C4F821F43118BF23B3DDDB46C.47524C9F3065EBF2A9BADA400047319E24ECD7AB&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=h-uDR9AcuGo&ei=e0Eja7ijCcTbsfIP48_i4QI&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497835&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=D8ED31D305AD545C4F821F43118BF23B3DDDB46C.47524C9F3065EBF2A9BADA400047319E24ECD7AB&key=yt8&kind=asr&lang=en&variant=unified"
+      },
       "transcript": ""
     },
-    "jkop5RLbtkg": {
-      "channel": "Excess Returns",
-      "channel_id": "UCPYvx_y92dvI1PSdiho0ALw",
-      "title": "The Dot-Com Top Started Like This | Why Jim Paulsen Says This Sell-Off Isn't Done",
-      "published": "2026-12-11T15:00:05+00:00",
-      "subs": {},
+    "dl0Gqd3t2WE": {
+      "channel": "The Compound",
+      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
+      "title": "The Worst Market Breadth Since 2000",
+      "published": "2026-12-16T20:24:56+00:00",
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=dl0Gqd3t2WE&ei=fEEja7qQBey0t7EPr92S4QU&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497836&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=CC881F1A36AC75FFC22244C77DF6BD7F53BF770B.EDB57D546947C971C56F938357E66E38547C856D&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=dl0Gqd3t2WE&ei=fEEja7qQBey0t7EPr92S4QU&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497836&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=CC881F1A36AC75FFC22244C77DF6BD7F53BF770B.EDB57D546947C971C56F938357E66E38547C856D&key=yt8&kind=asr&lang=en&variant=unified"
+      },
       "transcript": ""
     },
     "hb_RiVuUIog": {
       "channel": "The Compound",
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "title": "Will the stock market rise in 2027?",
-      "published": "2026-12-16T02:22:15+00:00",
+      "title": "Will the Stock Market Rise in 2027?",
+      "published": "2026-12-16T18:35:39+00:00",
+      "subs": {},
+      "transcript": ""
+    },
+    "l0wttfTUcOA": {
+      "channel": "The Compound",
+      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
+      "title": "The Fed Just Might Crash the Stock Market | Animal Spirits 495",
+      "published": "2026-12-16T11:00:20+00:00",
       "subs": {},
       "transcript": ""
     },
@@ -204,7 +254,10 @@
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
       "title": "Did Everyday Investors Become Bitcoin Exit Liquidity?",
       "published": "2026-12-16T02:18:42+00:00",
-      "subs": {},
+      "subs": {
+        "ko": "https://www.youtube.com/api/timedtext?v=3fIITFoBuoY&ei=gkEja7_oNJKosfIP9fmEsQs&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497842&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=CDF2FCFB54E4310AF369CD880D52CD88305EEE0A.8030604CD5881F39CE8567FEB0F26799EF1CA6D9&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
+        "en": "https://www.youtube.com/api/timedtext?v=3fIITFoBuoY&ei=gkEja7_oNJKosfIP9fmEsQs&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797497842&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=CDF2FCFB54E4310AF369CD880D52CD88305EEE0A.8030604CD5881F39CE8567FEB0F26799EF1CA6D9&key=yt8&kind=asr&lang=en&variant=unified"
+      },
       "transcript": ""
     },
     "UooDNcbBXhw": {
@@ -212,25 +265,6 @@
       "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
       "title": "Carl Icahn’s Fall-Off Must Be Studied | WAYT?",
       "published": "2026-12-15T23:08:45+00:00",
-      "subs": {},
-      "transcript": ""
-    },
-    "CyfbHeqhNpw": {
-      "channel": "The Compound",
-      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "title": "A Simple Way to Tell If AI Stocks Are in a Bubble",
-      "published": "2026-12-15T20:58:18+00:00",
-      "subs": {
-        "ko": "https://www.youtube.com/api/timedtext?v=CyfbHeqhNpw&ei=QFwia_uYM4m0kucPrMKcsAQ&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439152&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=C0F6571B4B717015D4891EB713351D83E4A87EB6.69D0210FC26F0C3B7DE1606EB08E10880756A249&key=yt8&kind=asr&lang=ko&variant=timing-optimized",
-        "en": "https://www.youtube.com/api/timedtext?v=CyfbHeqhNpw&ei=QFwia_uYM4m0kucPrMKcsAQ&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1797439152&sparams=ip,ipbits,expire,v,ei,caps,opi,xoaf&signature=C0F6571B4B717015D4891EB713351D83E4A87EB6.69D0210FC26F0C3B7DE1606EB08E10880756A249&key=yt8&kind=asr&lang=en&variant=unified"
-      },
-      "transcript": ""
-    },
-    "UP2-WkzWEVQ": {
-      "channel": "The Compound",
-      "channel_id": "UCBRpqrzuuqE8TZcWw75JSdw",
-      "title": "Why Hasn’t the U.S. Economy Cracked Yet?",
-      "published": "2026-12-15T04:09:01+00:00",
       "subs": {},
       "transcript": ""
     }
